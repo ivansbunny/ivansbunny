@@ -1,1 +1,1 @@
-https://media.tenor.com/B2nYnJeEi6gAAAAe/ivan-alien-stage.png
+https://tenor.com/view/ivan-alien-stage-gif-534196197888658344
