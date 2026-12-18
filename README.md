@@ -1,14 +1,16 @@
-<img width="1131" height="175" alt="image" src="https://github.com/user-attachments/assets/c82fdc87-dfa3-4b83-9732-cfc6de842e25" />
+<img width="1200" height="278" alt="image" src="https://github.com/user-attachments/assets/35e307de-3319-4f17-9eef-8e99c2c5f51f" />
 
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/2e9d1173-256d-4bd3-907a-400e3af5d97a" />
+<img width="1200" height="198" alt="image" src="https://github.com/user-attachments/assets/bd2f4fe5-0c43-487a-ac92-20231d1e03ae" />
 
-<img width="1130" height="174" alt="image" src="https://github.com/user-attachments/assets/3603b243-c518-441f-9157-a4084eed6855" />
+
 
 Hi there! It’s a pleasure to have you here reading my introduction—I’ll try to keep it brief!
                   ≽^• ˕ • ྀི≼
+
                   
 
                  ꒰ᐢ. .ᐢ꒱    Here’s some information and a few fun facts about me! :
+
 
                         𑄝۪𓈒  ຼ ͜𓐇     I go by two names—Luka and Zuzi—but I personally prefer to be 
                                      called Luka.
